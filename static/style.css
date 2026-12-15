@@ -1,0 +1,54 @@
+/* PhishGuard AI - Blue Cybersecurity Theme */
+
+.stApp {
+    background:
+        linear-gradient(
+            rgba(0, 15, 45, 0.35),
+            rgba(0, 15, 45, 0.55)
+        ),
+        url("/app/static/background.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #ffffff;
+}
+
+/* Main content */
+.block-container {
+    max-width: 760px;
+    padding-top: 2rem;
+    padding-bottom: 1rem;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #ffffff !important;
+}
+
+/* Input field */
+.stTextInput input {
+    background: rgba(5, 25, 65, 0.65) !important;
+    color: white !important;
+    border: 1px solid #16baff !important;
+    border-radius: 10px !important;
+}
+
+/* Buttons */
+.stButton button {
+    background: #087cf0 !important;
+    color: white !important;
+    border: 1px solid #35c5ff !important;
+    border-radius: 8px !important;
+}
+
+/* Transparent result area */
+[data-testid="stAlert"] {
+    background: rgba(5, 35, 85, 0.75);
+    border-radius: 10px;
+}
+
+/* Text */
+p, label, span {
+    color: #ffffff;
+}
